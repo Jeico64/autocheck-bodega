@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0",
+  "updated_at": "2026-12-19",
+  "uma_mxn": 117.31,
+  "uma_vigencia": "2026-02-01",
+  "uma_fuente": "https://www.inegi.org.mx/temas/uma/",
+  "federal": {
+    "id": "mx-federal",
+    "nombre": "Reglamento de Tránsito en Carreteras y Puentes de Jurisdicción Federal",
+    "reforma": "DOF 13 de agosto de 2026",
+    "archivo": "fed_carreteras_2026-08.json",
+    "fuente_pdf": "https://www.diariooficial.gob.mx/nota_to_pdf.php?fecha=13/08/2026&edicion=VES"
+  },
+  "estados": {
+    "chihuahua": {
+      "id": "mx-chih-estatal",
+      "nombre": "Ley de Vialidad y Tránsito para el Estado de Chihuahua",
+      "reforma": "P.O.E. No. 93 del 21 de noviembre de 2026",
+      "archivo": "est_chihuahua_2026-11.json",
+      "fuente_pdf": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/117.pdf"
+    }
+  },
+  "municipios": {
+    "chihuahua/delicias": {
+      "id": "mx-chih-delicias",
+      "municipio": "Delicias",
+      "estado": "Chihuahua",
+      "estado_key": "chihuahua",
+      "municipal_disponible": false,
+      "usar_estatal": true,
+      "archivo": null,
+      "motivo": "No se encontró el Reglamento de Vialidad y Tránsito de Delicias en la página oficial de transparencia (revisión dic 2026). Conforme a la jerarquía vial, aplica el Estatal de Chihuahua."
+    }
+  }
+}
