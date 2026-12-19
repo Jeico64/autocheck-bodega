@@ -1,5 +1,5 @@
 {
-  "schema_version": "3.1",
+  "schema_version": "3.2",
   "updated_at": "2026-12-19",
   "uma_mxn": 117.31,
   "uma_vigencia": "2026-02-01",
@@ -19,7 +19,7 @@
       "reforma": "Decreto LXVIII/RFLEY/0596/2026 I P.O. · P.O.E. No. 93 del 21 de noviembre de 2026",
       "archivo": "est_chihuahua_2026-11.json",
       "fuente_pdf": "https://www.congresochihuahua2.gob.mx/biblioteca/leyes/archivosLeyes/117.pdf",
-      "articulos_total": 69,
+      "articulos_total": 98,
       "fuente_reglamento_pdf": "http://legismex.mty.itesm.mx/estados/ley-chih/CHIH-R-LeyVialTrans2020_04.pdf",
       "reglamento_reforma": "P.O.E. 11 de abril de 2020"
     }
